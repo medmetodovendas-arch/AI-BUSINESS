@@ -1,0 +1,23 @@
+# ============================================
+#   AI Auto Site Builder — Variáveis de Ambiente
+# ============================================
+
+# OpenAI API Key (obtenha em https://platform.openai.com/api-keys)
+OPENAI_API_KEY=sk-...
+
+# GitHub Personal Access Token
+# Permissões necessárias: repo (full control)
+# Obtenha em: https://github.com/settings/tokens
+GITHUB_TOKEN=ghp_...
+GITHUB_USERNAME=seu-usuario-github
+
+# Vercel Token
+# Obtenha em: https://vercel.com/account/tokens
+VERCEL_TOKEN=...
+
+# Vercel Team ID (opcional — deixe vazio se usar conta pessoal)
+VERCEL_TEAM_ID=
+
+# Servidor
+PORT=3001
+FRONTEND_URL=http://localhost:3000
